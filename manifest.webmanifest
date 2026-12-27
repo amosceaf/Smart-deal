@@ -1,0 +1,21 @@
+{
+  "id": "./",
+  "name": "Smart Deal",
+  "short_name": "Smart Deal",
+  "description": "Ressources numériques, outils professionnels et modèles prêts à l'emploi.",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0d0d20",
+  "theme_color": "#9275ff",
+  "icons": [
+    {
+      "src": "./app-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
