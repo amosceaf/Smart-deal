@@ -13,6 +13,10 @@
 body.light{--bg:#f5f5ff;--panel:#fff;--panel2:#f0efff;--text:#19182e;--muted:#65647c;--line:#dedcf0;background:radial-gradient(ellipse at 80% 0%,#c9bcff55,transparent 35%),var(--bg)}body.light .top{background:#f5f5ffee}body.light .float{background:#fff;color:#19182e}body.light .orb{box-shadow:0 0 65px #8565ef33,inset -18px -20px 35px #09091d33}
 @media(max-width:760px){.links{display:none;position:absolute;top:76px;left:0;right:0;background:var(--panel);padding:18px 5%;border-bottom:1px solid var(--line);flex-direction:column;gap:14px}.links.open{display:flex}.navbtn{display:block}.hero{padding:55px 0 35px;grid-template-columns:1fr;gap:10px}.visual{min-height:260px}.orb{width:205px;height:205px}.orb:after{font-size:58px}.grid{grid-template-columns:1fr}.callout{align-items:flex-start;flex-direction:column}.section{padding:35px 0 55px}}
 </style>
+
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" type="image/svg+xml" href="./app-icon.svg">
+<meta name="theme-color" content="#9275ff">
 </head>
 <body>
 <header class="top"><div class="wrap nav"><a class="brand" href="index.html"><span class="mark">S</span> SMART DEAL</a><button class="navbtn" id="menuBtn" aria-label="Ouvrir le menu">☰</button><nav class="links" id="navLinks"><a href="#univers">Nos univers</a><a href="#apropos">À propos</a><a href="parametres.html">Paramètres</a><a href="confidentialite.html">Confidentialité</a></nav></div></header>
@@ -34,4 +38,6 @@ document.getElementById('year').textContent=new Date().getFullYear();
 document.getElementById('menuBtn').addEventListener('click',()=>document.getElementById('navLinks').classList.toggle('open'));
 if(localStorage.getItem('smartdeal-theme')==='light')document.body.classList.add('light');
 </script>
+
+<script>if ("serviceWorker" in navigator) { window.addEventListener("load", () => navigator.serviceWorker.register("./sw.js").catch(() => {})); }</script>
 </body></html>
